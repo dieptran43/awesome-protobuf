@@ -45,6 +45,7 @@
 <a name="tools-plugins"></a>
 ### Plugins
 - [protoc-gen-validate](https://github.com/bufbuild/protoc-gen-validate) - protoc plugin to generate polyglot message validators
+- [grpc-dc](https://github.com/browser-grpc/grpc-over-datachannels) - protoc plugins for generating RPC clients and servers that communicate over WebRTC DataChannels
 
 <a name="ide"></a>
 ## IDE/Text Editors
